@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ppauction/submit",
+	"title": "Start an Auction Form",
+	"category": "widgets",
+	"icon": "plus-alt",
+	"description": "The form members use to start or edit their own auction.",
+	"keywords": [
+		"directory",
+		"submit",
+		"add listing",
+		"form"
+	],
+	"textdomain": "premiumpress-auction",
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "ppauction-frontend"
+}

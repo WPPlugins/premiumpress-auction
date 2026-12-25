@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ppauction/my-listings",
+	"title": "My Auctions",
+	"category": "widgets",
+	"icon": "id",
+	"description": "A member's own auctions with edit and delete, the auctions they have bid on, and their saved favourites.",
+	"keywords": [
+		"directory",
+		"account",
+		"dashboard",
+		"favourites"
+	],
+	"textdomain": "premiumpress-auction",
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"editorScript": "file:./index.js",
+	"style": "ppauction-frontend"
+}
